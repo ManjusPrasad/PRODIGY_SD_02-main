@@ -5,7 +5,7 @@ import time
 root = tk.Tk()
 root.title("Guess the Number!")
 root.geometry("550x450")
-root.config(bg="#b7e4c7")
+root.config(bg="#88E788")
 label=tk.Label(root,text="Hello there! Can you guess the number I'm thinking of?",font=("Comic Sans MS",12),bg="#e2f3e8")
 label.pack()
 number_to_guess = random.randint(1, 100)
@@ -63,7 +63,7 @@ def check_guess():
     else:
         type_text(result_label, "Please enter a valid number!", "red")
 def celebration_popup():
-    messagebox.showinfo("Congratulations!", f"You did it !!!\nYou guessed the number correctly!")
+    messagebox.showinfo("Congratulations 🎉!", f"You did it !!!\nYou guessed the number correctly!")
 def reset_game():
     global number_to_guess, attempts
     bounce_button(reset_btn)
