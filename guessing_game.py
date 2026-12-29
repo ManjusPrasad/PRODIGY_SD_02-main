@@ -63,7 +63,7 @@ def check_guess():
     else:
         type_text(result_label, "Please enter a valid number!", "red")
 def celebration_popup():
-    messagebox.showinfo("Congratulations!", f"You did it !!!\nYou guessed the number correctly!")
+    messagebox.showinfo("Congratulations 🎉!", f"You did it !!!\nYou guessed the number correctly!")
 def reset_game():
     global number_to_guess, attempts
     bounce_button(reset_btn)
