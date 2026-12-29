@@ -70,7 +70,7 @@ def reset_game():
     number_to_guess = random.randint(1, 100)
     attempts = 0
     entry.delete(0, tk.END)
-    type_text(result_label, "New game started! Enter your guess.","black")
+    type_text(result_label, "New game started🎮! Enter your guess.","black")
 def create_button(master, text, command, color):
     return tk.Button(master,text=text,command=command,bg=color,fg="black",activebackground="#dcedc8",font=("Comic Sans MS", 12),relief="flat",bd=2,padx=10,pady=5)
 title = tk.Label(root, text="Guess the Number (1–100)", font=("Comic Sans MS", 16, "bold"), bg="#4EC94E")
